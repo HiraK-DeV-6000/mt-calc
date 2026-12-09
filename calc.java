@@ -24,7 +24,7 @@ public class Main{
         if(whattypecalc.contains("Addition")){
             while(playing){
              System.out.println("enter num 1");
-             System.out.print("\033[32m@\033[0m");
+             
              int number = hi.nextInt();
              hi.nextLine();
              
